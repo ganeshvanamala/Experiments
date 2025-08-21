@@ -1,0 +1,50 @@
+<html>
+<head>
+    <title>calucator</title>
+</head>
+<body>
+    <h2>Result<span id ="result"> </span> </h2>
+    <input type="text" id ="num1" placeholder="Enter 1st number"><br>
+    <input type="text" id ="num2" placeholder="Enter 2nd number"><br>
+    <button id ="add"   onclick="calculate('+')">add chey bro</button>
+    <button id ="substract"   onclick="calculate('-')">substract chey bro</button> &nbsp;
+    <button id ="multiply"   onclick="calculate('*')">multiply chey bro</button>&nbsp;
+    <button id ="divide"   onclick="calculate('/')">divide chey bro</button>&nbsp;
+    <script>
+    function calculate(operation)
+    {
+        let n1=parseFloat(document.getElementById("num1").value);
+        let n2=parseFloat(document.getElementById("num2").value);
+        let result;
+
+
+        if(isNaN(n1) || isNaN(n2)){
+            document.getElementById("result").innerHTML ="thappu kottav babu";
+            return;
+        }
+
+         switch (operation){
+            case'+':
+                    result= n1 +n2;
+                    break;
+            case '-':
+                    result = n1-n2;
+                    break;
+            case '*':
+                    result =n1*n2;
+                    break ;
+            case '/':
+                 if(n2==0){
+                document.getElementById("result").innerHTML="0 toh divide kadu anna";
+                return;
+                 }
+                 else{
+                    result=n1/n2;
+                 }
+                 break;
+         }
+        document.getElementById("result").innerHTML = result;
+
+    }
+</script>
+</body>

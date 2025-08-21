@@ -1,0 +1,36 @@
+<html>
+    <head><title>Current time</title></head>
+    <body>
+        <h2>Current Time:</h2>
+        <p id = "time"></p>
+        <h2 >Current date:</h2>
+        <p id ="date"></p>
+        <h2 id="marks">  </h2>
+        <script>
+            function updateTime(){
+                let now = new Date();
+                let dat = new Date();
+                document.getElementById("time").innerHTML=now.toLocaleTimeString();
+                document.getElementById("date").innerHTML=dat.toDateString();
+            }
+            function score(){
+                let score = 55;
+             if(score >=90){
+                console.log("Grade A");
+                document.getElementById("marks").innerHTML="Grade A";
+                            }
+                else if(score>=75){
+                console.log("Grade B");
+                document.getElementById("marks").innerHTML="Grade B";
+                    }
+                    else{
+                        document.getElementById("marks").innerHTML="Grade C";
+                    console.log("Fail");
+                    }
+            }
+            setInterval(updateTime,1000);
+            updateTime();
+            score();
+        </script>
+    </body>
+</html>

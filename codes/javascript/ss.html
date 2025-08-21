@@ -1,0 +1,29 @@
+<html>
+    <body>
+        <form id ="myform" onsubmit="return display()">
+
+        Name : <input type="text" id="name"><br>
+         Age: <input type="age" id="age"><br>
+         <input type="submit" value="submit">
+         
+          
+    </form>
+    <div>
+        <h2>Submitted Data</h2>
+        NAme :<span id ="spanname"></span><br>
+    Age :<span id ="spanage" ></span><br>
+    </div>
+    <script>
+        function display(){
+            const myform =document.getElementById('regform')
+            var varname= document.getElementById('name').value;
+            document.getElementById('spanname').innerText =varname;
+            var vared =document.getElementById('spanage').value;
+            document.getElementById('spanage').innerText= varname;
+            return false;
+
+        }
+        
+    </script>
+    </body>
+</html>

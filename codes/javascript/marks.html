@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>Marks</title>
+    </head>
+    <body>
+        <input type="text" id="marks" placeholder="Enter the marks"><br>
+        <button id="btn" onclick="markscal()" >CLick here to know grades</button>
+        <br>
+        <h1 id="txt" ></h1>
+        <script>
+            function markscal(){
+                let marks = parseFloat(document.getElementById("marks").value);
+                let grade;
+                if(marks >=90) grade ="A";
+                else if(marks >= 70) grade ="B";
+                else grade ="Faiiiiiiiiiiiillllllllllllllllllllllllllllllllllllllllllllllllll";
+                document.getElementById("txt").innerHTML=grade;
+            }
+        </script>
+    </body>
+</html>

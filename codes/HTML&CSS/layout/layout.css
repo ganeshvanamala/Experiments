@@ -1,0 +1,53 @@
+.sidebar{
+    background-image: url('https://images.unsplash.com/photo-1482192596544-9eb780fc7f66');
+    background-size: cover;
+    color: aliceblue;
+    height: 100vh;
+    width: 25%;
+    padding: 20px;
+    border-width:  solid;
+    border-color: black;
+
+}
+.container{
+    display: flex;
+    flex-direction: row;
+
+}
+ li .menu{
+    margin:30px;
+    cursor: pointer;
+    height: 40px;
+    position: relative;
+}
+  li:hover{
+    border-bottom: 5px;
+    background-color: green;
+}
+
+.main-content{
+   background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');
+ background-size: cover;
+    color: white;
+    height: 100vh;
+    width: 75%;
+
+}
+.submenu{
+display : none;
+}
+
+li:hover .submenu{
+    display: block;
+   
+}
+
+
+
+@media(max-width: 600px) {
+    .container{
+        flex-direction: column;
+    }
+
+    
+}

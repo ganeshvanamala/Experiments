@@ -1,0 +1,21 @@
+form {
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3); 
+    border-radius: 7px;
+    padding: 5px;
+    background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+
+    background-size: cover;    
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+    margin-bottom: 8px;
+}
+button{
+    background-color: rgb(15, 236, 173);
+    border-radius: 7px;
+}
+.for{
+    background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+
+
+}
